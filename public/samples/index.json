@@ -1,0 +1,44 @@
+[
+  {
+    "file": "statement-edited.pdf",
+    "label": "A payslip saved three times",
+    "blurb": "Both earlier versions are still inside the file. The net-pay figure is different in each one.",
+    "revisions": 3,
+    "bytes": 3643
+  },
+  {
+    "file": "signed-then-appended.pdf",
+    "label": "Signed, then added to",
+    "blurb": "A digital signature, and then more bytes after it — which is ordinary, and which peelback describes without judging.",
+    "revisions": 2,
+    "bytes": 3063
+  },
+  {
+    "file": "modern-payslip.pdf",
+    "label": "A modern file with no “xref” in it",
+    "blurb": "Compressed cross-reference and object streams. Two saves, invisible to anything that searches for keywords.",
+    "revisions": 2,
+    "bytes": 2108
+  },
+  {
+    "file": "linearized-trap.pdf",
+    "label": "Trap: one save that looks like two",
+    "blurb": "Web-optimised, so there is a second %%EOF near the start. peelback reports one save.",
+    "revisions": 1,
+    "bytes": 1954
+  },
+  {
+    "file": "attachment-trap.pdf",
+    "label": "Trap: a PDF with a PDF inside it",
+    "blurb": "The attachment brings four %%EOF markers of its own. peelback reports one save, and names the attachment.",
+    "revisions": 1,
+    "bytes": 5700
+  },
+  {
+    "file": "eof-in-stream.pdf",
+    "label": "Trap: %%EOF printed on the page",
+    "blurb": "The marker appears in the page text. peelback reports one save.",
+    "revisions": 1,
+    "bytes": 1535
+  }
+]

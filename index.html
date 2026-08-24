@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#faf9f7" />
+    <meta
+      name="description"
+      content="See every version a PDF still contains. Saving a PDF appends to it, so earlier versions stay inside the file — peelback follows the cross-reference chain, hands each one back as a PDF you can open, and reads what wrote it. Runs entirely in your browser; nothing is uploaded."
+    />
+    <!--
+      This tool makes no network request of its own beyond its own assets, so
+      connect-src carries nothing but the analytics beacon and the feedback
+      endpoint, and scripts/gate.mjs asserts it carries nothing else — an origin
+      granted here but never contacted would still appear in the privacy modal's
+      list of who can see anything, which is a claim about the reader's exposure
+      that is not true.
+      script-src and connect-src must BOTH carry feedback.benrichardson.dev, or
+      the widget loads and every submission then fails silently with nothing but
+      a console violation the reader never sees.
+      blob: is in worker-src for the module worker and pdf.js's worker; it is in
+      img-src because pages are drawn to a canvas and read back.
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com https://feedback.benrichardson.dev; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data: https://cloudflareinsights.com https://feedback.benrichardson.dev; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta property="og:title" content="peelback" />
+    <meta
+      property="og:description"
+      content="See every version a PDF still contains. Read its production chain and recover the earlier saves buried inside it, without the file leaving your browser."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://peelback.benrichardson.dev/" />
+    <meta property="og:image" content="https://peelback.benrichardson.dev/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="peelback" />
+    <meta
+      name="twitter:description"
+      content="See every version a PDF still contains. Read its production chain and recover the earlier saves buried inside it, without the file leaving your browser."
+    />
+    <meta name="twitter:image" content="https://peelback.benrichardson.dev/og.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="peelback" />
+    <title>peelback — see every version a PDF still contains</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "peelback",
+        "description": "See every version a PDF still contains. Read its production chain and recover the earlier saves buried inside it, without the file leaving your browser.",
+        "url": "https://peelback.benrichardson.dev/",
+        "image": "https://peelback.benrichardson.dev/og.png",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "browserRequirements": "Requires JavaScript",
+        "author": { "@type": "Person", "name": "Ben Richardson", "url": "https://benrichardson.dev" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ba2bab2193ba42c1bea3d6714fcd0e28"}'></script>
+    <script defer src="https://feedback.benrichardson.dev/w.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

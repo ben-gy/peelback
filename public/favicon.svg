@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="peelback">
+  <!-- A full-bleed rounded tile: the icon generator rasterises this into the
+       opaque Home-Screen PNGs, so the background rect has to be here. -->
+  <rect width="64" height="64" rx="14" fill="#faf9f7"/>
+  <!-- Three stacked sheets with the top one peeled back at the corner: the
+       earlier version showing through from underneath. -->
+  <g fill="none" stroke="#2d4f9e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M17 45.5V21a3 3 0 0 1 3-3h13.5" opacity="0.32"/>
+    <path d="M21.5 49.5V25a3 3 0 0 1 3-3h13.5" opacity="0.6"/>
+    <path d="M26 53V29a3 3 0 0 1 3-3h11.5l7.5 7.6V53a3 3 0 0 1-3 3H29a3 3 0 0 1-3-3Z" fill="#ffffff"/>
+    <path d="M40.5 26v5.6a2 2 0 0 0 2 2H48"/>
+  </g>
+  <g stroke="#2d4f9e" stroke-width="2.4" stroke-linecap="round" opacity="0.75">
+    <path d="M32 40h10"/>
+    <path d="M32 46h7"/>
+  </g>
+</svg>

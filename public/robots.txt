@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peelback.benrichardson.dev/sitemap.xml
